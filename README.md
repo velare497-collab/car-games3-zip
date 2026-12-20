@@ -26,8 +26,7 @@ make
 Гру треба запускати так, щоб поруч лежала папка `assets/` (скрипт `run_game.sh` це робить сам).
 
 ## Windows
-Встанови MSYS2 і пакети з `run_game.bat` (там є готова команда), потім двічі клацни `run_game.bat`.
-Поруч з `car_game.exe` мають лежати `SDL2.dll`, `SDL2_image.dll`, `SDL2_ttf.dll`, `SDL2_mixer.dll` та папка `assets`.
+для запуску потрібно запустити від імені адміна (бо дефендер не дасть запустити її).та розпакувати zip архів 
 
 ## Windows 10/11: один exe без DLL
 У терміналі MSYS2 UCRT64 з каталогу проєкту: `./build_windows.sh`. Скрипт збирає `car_game.exe` зі статично вшитими SDL2, SDL2_image, SDL2_ttf, SDL2_mixer і кладе його разом з `assets/` у `dist/CarGames3D/`. Цю папку (або `CarGames3D-windows.zip`) можна копіювати на будь-який Windows 10/11, DLL не потрібні.
